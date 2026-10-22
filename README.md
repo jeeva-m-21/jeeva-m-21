@@ -6,7 +6,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=13&duration=2200&pause=700&color=C96442&center=true&vCenter=true&width=520&height=25&lines=%3E+BUILDING+IN+PUBLIC;%3E+SHIP.+LEARN.+REPEAT." alt="Orange animated pixel-style motto" />
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-141413?style=for-the-badge&logo=vercel&logoColor=FFFFFF)](https://jeeva-m.vercel.app)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-141413?style=for-the-badge&logo=vercel&logoColor=FFFFFF)](https://www.jeeva.website/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-C96442?style=for-the-badge&logo=linkedin&logoColor=FFFFFF)](https://www.linkedin.com/in/jeeva4772/)
 [![Email](https://img.shields.io/badge/CONTACT-30302E?style=for-the-badge&logo=gmail&logoColor=FFFFFF)](mailto:jeeva4772@gmail.com)
 
