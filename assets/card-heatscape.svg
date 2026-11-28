@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 205" width="580" height="205" fill="none">
+  <rect width="580" height="205" rx="10" fill="#0B0C0E"/>
+  <rect x="0.5" y="0.5" width="579" height="204" rx="9.5" stroke="#222630" stroke-opacity="1"/>
+  <rect x="0" y="0" width="580" height="3" rx="1.5" fill="#262A33"/>
+
+  <text x="26" y="42" fill="#EEF0F3" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.02em">HeatScape GCC</text>
+  <text x="554" y="40" fill="#5D6470" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" text-anchor="end">2026 ↗</text>
+
+  <text x="26" y="64" fill="#1F2DE6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Geospatial ML Urban Heat Planner</text>
+
+  <text x="26" y="96" fill="#C7CDD6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Urban heat risk map and intervention planner across all 15 zones</text>
+  <text x="26" y="116" fill="#C7CDD6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">and 200 wards of Greater Chennai Corporation.</text>
+
+  <text x="26" y="144" fill="#9AA2B0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">15 Zones · 200 Wards · Docker Compose ready</text>
+
+  <g transform="translate(26, 162)">
+        <rect width="75" height="24" rx="4" fill="#14161A" stroke="#262A33" stroke-width="1" />
+        <text x="37.6" y="16" fill="#EEF0F3" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" text-anchor="middle">Next.js</text>
+      </g>
+<g transform="translate(109.19999999999999, 162)">
+        <rect width="75" height="24" rx="4" fill="#14161A" stroke="#262A33" stroke-width="1" />
+        <text x="37.6" y="16" fill="#EEF0F3" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" text-anchor="middle">FastAPI</text>
+      </g>
+<g transform="translate(192.39999999999998, 162)">
+        <rect width="75" height="24" rx="4" fill="#14161A" stroke="#262A33" stroke-width="1" />
+        <text x="37.6" y="16" fill="#EEF0F3" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" text-anchor="middle">PostGIS</text>
+      </g>
+<g transform="translate(275.59999999999997, 162)">
+        <rect width="75" height="24" rx="4" fill="#14161A" stroke="#262A33" stroke-width="1" />
+        <text x="37.6" y="16" fill="#EEF0F3" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" text-anchor="middle">XGBoost</text>
+      </g>
+</svg>
