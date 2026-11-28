@@ -1,111 +1,135 @@
 <div align="center">
 
-<a href="https://github.com/jeeva-m-21">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=135&section=header&text=JEEVA%20M&fontFamily=Press+Start+2P&fontSize=52&fontAlignY=52&fontColor=FFFFFF&animation=fadeIn&color=141413" width="100%" alt="Animated white pixel-font header for Jeeva M" />
+<a href="https://www.jeeva.website/">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=150&section=header&text=JEEVA%20M&fontSize=48&fontAlignY=46&fontColor=EEF0F3&animation=fadeIn&color=0B0C0E&desc=Software%20Development%20Engineer%20%C2%B7%20Chennai%2C%20India&descSize=16&descAlignY=68&descColor=9AA2B0" width="100%" alt="Jeeva M — Software Development Engineer" />
 </a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=13&duration=2200&pause=700&color=C96442&center=true&vCenter=true&width=520&height=25&lines=%3E+BUILDING+IN+PUBLIC;%3E+SHIP.+LEARN.+REPEAT." alt="Orange animated pixel-style motto" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=15&duration=2600&pause=900&color=1F2DE6&center=true&vCenter=true&width=640&height=30&lines=Software+systems+built+to+ship.;Backend+retrieval+engines+%C2%B7+Local-first+MCP+%C2%B7+C%2B%2B17+navigation." alt="Software systems built to ship" />
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-141413?style=for-the-badge&logo=vercel&logoColor=FFFFFF)](https://www.jeeva.website/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-C96442?style=for-the-badge&logo=linkedin&logoColor=FFFFFF)](https://www.linkedin.com/in/jeeva4772/)
-[![Email](https://img.shields.io/badge/CONTACT-30302E?style=for-the-badge&logo=gmail&logoColor=FFFFFF)](mailto:jeeva4772@gmail.com)
+<br />
+
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-1F2DE6?style=for-the-badge&logo=vercel&logoColor=FFFFFF)](https://www.jeeva.website/)
+[![Resume PDF](https://img.shields.io/badge/RESUME%20PDF-0B0C0E?style=for-the-badge&logo=adobeacrobatreader&logoColor=FFFFFF)](https://www.jeeva.website/resume.pdf)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-14161A?style=for-the-badge&logo=linkedin&logoColor=FFFFFF)](https://www.linkedin.com/in/jeeva4772/)
+[![Email](https://img.shields.io/badge/EMAIL-14161A?style=for-the-badge&logo=gmail&logoColor=FFFFFF)](mailto:jeeva4772@gmail.com)
 
 </div>
 
-## Selected work
+---
+
+## Live Deployed Applications
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### [01 · ResearchOS](https://github.com/jeeva-m-21/ResearchOS)
+### [Lekt](https://lekt.jeeva.website/) &nbsp; ![Live](https://img.shields.io/badge/LIVE-1F2DE6?style=flat-square)
+**Editorial arXiv Paper Reader**
 
-A research workspace with a memory: experiments, papers, artifacts, provenance, hybrid search, and AI assistance in one connected system.
+Daily arXiv preprint reader that turns dense papers into scannable Problem, Method, Results, and Limitations cards.
 
-`DDD` `FastAPI` `PostgreSQL` `pgvector`
+`TypeScript` · `Next.js` · `React` · `Tailwind CSS`
 
-</td>
-<td width="50%" valign="top">
-
-### [02 · ProblemAtlas](https://github.com/jeeva-m-21/ProblemAtlas)
-
-A platform for finding real-world gaps, collecting evidence, and creating collaborative spaces around meaningful problems.
-
-`Next.js` `React` `TypeScript` `Tailwind`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [03 · ForgeMCU](https://github.com/jeeva-m-21/ForgeMCU)
-
-Exploring AI-assisted embedded development: firmware generation, MCU project structure, and hardware-aware tooling.
-
-`Python` `Embedded` `MCU` `Firmware`
+[Open Live App →](https://lekt.jeeva.website/) · [Repository →](https://github.com/jeeva-m-21/lekt)
 
 </td>
 <td width="50%" valign="top">
 
-### [04 · Edge vision](https://github.com/jeeva-m-21/YOLOv8-CropDensity)
+### [Shopfront](https://shopfront-rouge.vercel.app) &nbsp; ![Live](https://img.shields.io/badge/LIVE-1F2DE6?style=flat-square)
+**PostGIS + MCP Directory**
 
-Computer vision for the field: crop-density estimation, leaf segmentation, and water monitoring.
+Chennai local business directory with natural-language spatial search powered by PostgreSQL/PostGIS, reranking, and an official MCP Registry server.
 
-[Crop density](https://github.com/jeeva-m-21/YOLOv8-CropDensity) · [Leaf segmentation](https://github.com/jeeva-m-21/Leaf-Segmentation-Using-YOLOv8-for-Precision-Agriculture) · [Water Sentinel](https://github.com/jeeva-m-21/Water-sentinel)
+`Next.js 15` · `PostGIS` · `MCP` · `234/234 Vitest` · `Playwright E2E`
+
+[Open Live App →](https://shopfront-rouge.vercel.app) · [Repository →](https://github.com/jeeva-m-21/shopfront)
 
 </td>
 </tr>
 </table>
 
-## Tech stack
+---
 
-<div align="center">
-
-**BUILD**
-
-<img src="https://skillicons.dev/icons?i=python,ts,react,nextjs,fastapi&perline=5" alt="Python, TypeScript, React, Next.js, FastAPI" />
-
-**INTELLIGENCE**
-
-<img src="https://skillicons.dev/icons?i=pytorch,opencv&perline=5" alt="PyTorch and OpenCV" />
-
-**DATA**
-
-<img src="https://skillicons.dev/icons?i=postgres,redis&perline=5" alt="PostgreSQL and Redis" />
-
-**SHIP**
-
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,github,linux&perline=5" alt="Docker, Kubernetes, GitHub, Linux" />
-
-</div>
-
-## How I build
-
-<div align="center">
+## Core Engineering Builds
 
 <table>
 <tr>
-<td align="center"><b>01</b><br />understand the domain</td>
-<td align="center">→</td>
-<td align="center"><b>02</b><br />make the core reliable</td>
-<td align="center">→</td>
-<td align="center"><b>03</b><br />add useful intelligence</td>
+<td width="50%" valign="top">
+
+### [Orient](https://github.com/jeeva-m-21/orient)
+**Local-First MCP Codebase Map**
+
+Maps any codebase with deterministic Tree-sitter parsing so developers and AI coding agents understand architecture without blind exploration.
+
+- `201 unit + 14 E2E tests` · `100% local-first` · `Zero telemetry`
+- `TypeScript` · `MCP` · `Tree-sitter` · `Next.js`
+
+</td>
+<td width="50%" valign="top">
+
+### [ResearchOS](https://github.com/jeeva-m-21/ResearchOS)
+**DDD ML Engineering Platform**
+
+Open-source platform for experiment tracking, block notebooks, hybrid vector + BM25 + trigram search, and an offline-first SDK.
+
+- `Hexagonal DDD` · `PostgreSQL + pgvector` · `Redis Streams`
+- `Python` · `FastAPI` · `Kubernetes` · `Next.js`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Path Finder ESKF](https://github.com/jeeva-m-21/samsung-track3-pathfinder)
+**Zero-Allocation C++17 Inertial Navigation**
+
+15-state Error-State Kalman Filter for IMU-only dead-reckoning under heavy sensor degradation, with zero heap allocation in the hot loop.
+
+- `2.102 m ATE RMSE` · `12.80 ms/s single-core` · `23.52 MB peak RSS`
+- `C++17` · `Python` · `15-State ESKF`
+
+</td>
+<td width="50%" valign="top">
+
+### [HeatScape GCC](https://github.com/jeeva-m-21/HeatScape-GCC)
+**Geospatial ML Urban Heat Planner**
+
+Urban heat risk map and capital intervention planner covering all 15 zones and 200 wards of Greater Chennai Corporation.
+
+- `15 Zones · 200 Wards` · `Docker Compose ready`
+- `TypeScript` · `Next.js` · `FastAPI` · `PostGIS` · `XGBoost`
+
+</td>
 </tr>
 </table>
 
-</div>
+---
 
-I like working on the part after the demo: making systems reproducible, interfaces useful, and documentation clear enough for the next engineer to pick up the thread.
+## Experience & Education
 
-I am a Vellore Institute of Technology student based in Chennai, India, open to internships, research collaborations, and hard engineering problems in AI systems, backend architecture, developer experience, and edge ML.
+| Organization | Role | Period | Highlights |
+| :--- | :--- | :--- | :--- |
+| **Zevaras** | SDE Intern | May – Jul 2026 | FastAPI legal RAG with dense + BM25 + RRF + BGE reranking, multi-provider Bedrock adapter, ChromaDB → PostgreSQL (`pgvector`) |
+| **IISc Bangalore** | AI/ML Intern · M.S. Bobji Lab | May – Jun 2025 | 3.1M-param YOLOv8 Nano leaf segmentation (`0.674 mAP@0.5`), `78 ms` inference on Snapdragon 855 |
+| **HCLTech** | Software Engineering Intern | 2024 | Enterprise software delivery, structured code review, and CI/CD workflows |
+| **VIT Chennai** | Integrated M.Tech in Software Engineering | 2023 – 2028 | **9.07 / 10.00 CGPA** · Merit Student Award (Twice) · 1st Prize, HCLTech Embedded Systems Hackathon |
+
+---
+
+## Tech Stack
 
 <div align="center">
 
-[![Explore repositories](https://img.shields.io/badge/EXPLORE%20REPOSITORIES-C96442?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/jeeva-m-21?tab=repositories)
-[![Read portfolio](https://img.shields.io/badge/READ%20PORTFOLIO-141413?style=for-the-badge&logo=vercel&logoColor=FFFFFF)](https://jeeva-m.vercel.app)
+<img src="https://skillicons.dev/icons?i=python,ts,cpp,java,postgres,redis,fastapi,nextjs,react,tailwind,pytorch,docker,kubernetes,vitest,linux,git&perline=8" alt="Python, TypeScript, C++, Java, PostgreSQL, Redis, FastAPI, Next.js, React, Tailwind CSS, PyTorch, Docker, Kubernetes, Vitest, Linux, Git" />
 
-<sub>Chennai, India · Vellore Institute of Technology · built with care, documented for the next engineer</sub>
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=141413&stroke=C96442&strokeWidth=2" width="100%" alt="Animated profile footer" />
+---
+
+<div align="center">
+
+<sub>Open to software engineering internships, backend roles, and AI infrastructure teams · <a href="https://www.jeeva.website/">jeeva.website</a></sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0B0C0E&stroke=1F2DE6&strokeWidth=2" width="100%" alt="Profile footer" />
 
 </div>
