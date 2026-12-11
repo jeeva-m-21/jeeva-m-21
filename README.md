@@ -4,7 +4,7 @@
 
 <p><a href="https://www.jeeva.website"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-site-dark.svg"><img alt="jeeva.website" src="assets/btn-site-light.svg"></picture></a> <a href="Jeeva_M_Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-resume-dark.svg"><img alt="Résumé" src="assets/btn-resume-light.svg"></picture></a> <a href="https://www.linkedin.com/in/jeeva4772/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img alt="LinkedIn" src="assets/btn-linkedin-light.svg"></picture></a> <a href="mailto:jeeva4772@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img alt="Email" src="assets/btn-email-light.svg"></picture></a></p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img alt="−43% agent cost with Kenwise · 95% grounded cards in Lekt · 9 merged PRs upstream · 2,000+ codemod downloads in its first week" src="assets/stats-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img alt="−43% agent cost with Kenwise · 95% grounded cards in Lekt · 9 merged PRs upstream · 2,000+ codemod npm downloads in 30 days" src="assets/stats-light.svg" width="100%"></picture>
 
 <br>
 

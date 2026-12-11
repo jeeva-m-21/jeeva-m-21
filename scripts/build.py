@@ -33,7 +33,7 @@ W = 880  # card width; GitHub's README column is ~830-900px wide
 # ── content (from portfolio-website/src/lib/projects.ts) ──────────────────────────────────
 
 RECENT = [
-    ("Dec 2026", "Released prisma-v8-codemod on npm: 2,000+ downloads in its first week"),
+    ("Dec 2026", "Released prisma-v8-codemod on npm: 2,000+ downloads in 30 days"),
     ("Dec 2026", "Docs PR merged into Apache Polaris"),
     ("Dec 2026", "Transcript import merged into ClickHouse Loom (+4,100 lines)"),
     ("Dec 2026", "Lekt grounding gate: 58% → 95% fully grounded cards"),
@@ -43,7 +43,7 @@ HERO_STATS = [
     ("−43%", "agent cost with Kenwise"),
     ("95%", "grounded cards in Lekt"),
     ("9", "merged PRs upstream (Apache, ClickHouse…)"),
-    ("2,000+", "codemod downloads in its first week"),
+    ("2,000+", "codemod npm downloads in 30 days"),
 ]
 LEKT = dict(
     num="01", kind="Full-stack · Web + Android · LLM pipeline", name="Lekt", icon="lekt-icon.svg",
@@ -52,7 +52,7 @@ LEKT = dict(
     metrics=[("58→95%", "cards fully grounded after the verifier gate"),
              ("34→0%", "malformed cards in the live feed"),
              ("4–5×", "faster reads on Redis cache hit"),
-             ("1.5s→0.35s", "page load after region co-location")],
+             ("100%", "faithfulness on 499 eval claims")],
     stack=["Python", "FastAPI", "PostgreSQL", "pgvector", "Redis", "Next.js", "TypeScript", "Docker"],
     links="lekt.jeeva.website  ·  github.com/jeeva-m-21/lekt  ·  Android APK",
 )
@@ -60,7 +60,7 @@ KENWISE = dict(
     num="02", kind="Developer tool · MCP server + CLI · npm", name="Kenwise", icon="kenwise-icon.svg",
     tagline="Know the code your AI wrote. Folder notes that are verified against the code and flagged when they go stale.",
     badges=["Published on npm", "MIT licensed", "Works with Claude Code"],
-    metrics=[("−43%", "agent cost across 17 tasks (95% CI −54% to −22%)"),
+    metrics=[("−43%", "agent cost across 17 tasks, with no loss in accuracy"),
              ("53→15", "tool calls per orientation question"),
              ("204", "passing tests across 31 files"),
              ("4,407→631", "get_map tokens versus v0.1")],
@@ -201,7 +201,7 @@ def woff2_b64(key: str, chars: set[str]) -> str:
         opts.hinting = False
         opts.desubroutinize = True
         opts.name_IDs = [0, 1, 2, 3, 4, 5, 6, 13, 14]  # keep copyright + OFL licence notices
-        font = TTFont(FACES[key].path)
+        font = TTFont(FACES[key].path, recalcTimestamp=False)  # keep output byte-stable across builds
         sub = subset.Subsetter(opts)
         sub.populate(text="".join(chars) + " ")
         sub.subset(font)
@@ -437,7 +437,7 @@ def hero():
 def stats():
     global DOC
     DOC = d = Doc("stats", "−43% agent cost with Kenwise · 95% grounded cards in Lekt · 9 merged PRs upstream · "
-                           "2,000+ codemod downloads in its first week")
+                           "2,000+ codemod npm downloads in 30 days")
     svg, h = metrics(0, 0, W, HERO_STATS, vsize=38, lsize=13.5, pad=24, delay=.1)
     d.add(svg)
     d.write(h)
