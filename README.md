@@ -1,180 +1,92 @@
-<div align="center">
+<!-- Cards are generated: edit scripts/build.py, then run `python3 scripts/build.py`. -->
 
-<a href="https://github.com/jeeva-m-21">
-<img src="https://capsule-render.vercel.app/api?type=rect&height=220&fontFamily=Press+Start+2P&text=JEEVA%20M&fontSize=70&fontColor=C96442&fontAlignY=40&desc=TECH%20ENTHUSIAST%20%2F%2F%20AI%20SYSTEMS%20%2F%2F%20EDGE%20ML&descSize=15&descColor=F5F4ED&descAlignY=67&animation=fadeIn&color=141413&stroke=C96442&strokeWidth=3" width="100%" alt="Jeeva M pixel-inspired animated header" />
-</a>
+<a href="https://www.jeeva.website"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img alt="Hi, I’m Jeeva. Software engineer in Chennai, India. I build backend and AI systems, and I care most about the part that comes after the demo: tests, evals and numbers that show the thing actually works." src="assets/hero-light.svg" width="100%"></picture></a>
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&duration=2800&pause=1000&color=C96442&center=true&vCenter=true&width=720&height=35&lines=%3E+TECH+ENTHUSIAST+ONLINE;%3E+BUILDING+WITH+AI+%2B+CODE;%3E+RESEARCHOS+%2F%2F+LOADED;%3E+EDGE+INTELLIGENCE+READY" alt="Pixel animated statement" />
-</a>
+<p><a href="https://www.jeeva.website"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-site-dark.svg"><img alt="jeeva.website" src="assets/btn-site-light.svg"></picture></a> <a href="https://www.jeeva.website/resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-resume-dark.svg"><img alt="Résumé" src="assets/btn-resume-light.svg"></picture></a> <a href="https://www.linkedin.com/in/jeeva4772/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img alt="LinkedIn" src="assets/btn-linkedin-light.svg"></picture></a> <a href="mailto:jeeva4772@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img alt="Email" src="assets/btn-email-light.svg"></picture></a></p>
 
-<a href="https://jeeva-m.vercel.app"><img src="https://img.shields.io/badge/Portfolio-F5F4ED?style=for-the-badge&logo=vercel&logoColor=141413&labelColor=F5F4ED" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/jeeva4772/"><img src="https://img.shields.io/badge/LinkedIn-F5F4ED?style=for-the-badge&logo=linkedin&logoColor=C96442&labelColor=F5F4ED" alt="LinkedIn" /></a>
-<a href="mailto:jeeva4772@gmail.com"><img src="https://img.shields.io/badge/Contact-F5F4ED?style=for-the-badge&logo=gmail&logoColor=C96442&labelColor=F5F4ED" alt="Contact" /></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img alt="−43% agent cost with Kenwise · 95% grounded cards in Lekt · 9 merged PRs upstream · 1st prize, HCLTech hackathon" src="assets/stats-light.svg" width="100%"></picture>
 
-<br />
-<sub><font color="#5e5d59">Chennai, India · Vellore Institute of Technology · open to high-signal engineering work</font></sub>
+<br>
 
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-01-dark.svg"><img alt="01 Selected work: Things I’ve shipped" src="assets/section-01-light.svg" width="100%"></picture>
 
-<div align="center">
+<a href="https://lekt.jeeva.website/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lekt-dark.svg"><img alt="Lekt: a daily research-paper feed whose AI summaries are checked against the paper before you see them. 58→95% cards fully grounded." src="assets/lekt-light.svg" width="100%"></picture></a>
 
-<img src="https://img.shields.io/badge/CLAUDE%20CODE-141413?style=for-the-badge&logo=anthropic&logoColor=C96442" alt="Claude Code" />
-<img src="https://img.shields.io/badge/AI%20NATIVE-C96442?style=for-the-badge&logoColor=F5F4ED" alt="AI native" />
-<img src="https://img.shields.io/badge/OPEN%20SOURCE-30302E?style=for-the-badge&logo=github&logoColor=F5F4ED" alt="Open source" />
+<sub>&nbsp;<a href="https://lekt.jeeva.website/">Live app</a> · <a href="https://github.com/jeeva-m-21/lekt">Source</a> · <a href="https://github.com/jeeva-m-21/lekt/releases/latest">Android APK</a></sub>
 
-</div>
+<br><br>
 
----
+<a href="https://kenwise.jeeva.website"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kenwise-dark.svg"><img alt="Kenwise: know the code your AI wrote. −43% agent cost across 17 tasks, 53→15 tool calls per orientation question." src="assets/kenwise-light.svg" width="100%"></picture></a>
 
-<table>
-<tr>
-<td width="57%" valign="top">
+<sub>&nbsp;<a href="https://kenwise.jeeva.website">Website</a> · <a href="https://github.com/jeeva-m-21/kenwise">Source</a> · <a href="https://www.npmjs.com/package/kenwise">npm</a> &nbsp; <a href="https://www.npmjs.com/package/kenwise"><img alt="kenwise npm downloads" src="https://img.shields.io/npm/dm/kenwise?style=flat-square&label=downloads&color=0c0c0e&labelColor=5f6368"></a></sub>
 
-## The human version
+<br><br>
 
-I build AI-native products and the infrastructure beneath them. My strongest work sits between **backend architecture, retrieval systems, developer tooling, and computer vision at the edge**.
+<a href="https://github.com/jeeva-m-21/prisma-v8-codemod"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codemod-dark.svg"><img alt="prisma-v8-codemod: migrates Prisma 7 queries to Prisma 8’s fluent ORM API. 80% of real queries auto-rewritten." src="assets/codemod-light.svg" width="100%"></picture></a>
 
-I care about the part after the demo: reproducibility, useful interfaces, honest documentation, and systems that another engineer can actually run.
+<sub>&nbsp;<a href="https://github.com/jeeva-m-21/prisma-v8-codemod">Source</a> · <a href="https://www.npmjs.com/package/prisma-v8-codemod">npm</a> · <a href="https://github.com/prisma/orm/issues/31381">Reported a Prisma 8 behaviour change upstream</a> &nbsp; <a href="https://www.npmjs.com/package/prisma-v8-codemod"><img alt="prisma-v8-codemod npm downloads" src="https://img.shields.io/npm/dm/prisma-v8-codemod?style=flat-square&label=downloads&color=0c0c0e&labelColor=5f6368"></a></sub>
 
-<a href="mailto:jeeva4772@gmail.com"><img src="https://img.shields.io/badge/LET'S%20BUILD-C96442?style=for-the-badge&logoColor=FAF9F5" alt="Let's build" /></a>
+<br><br>
 
-</td>
-<td width="43%" valign="top">
+<a href="https://github.com/jeeva-m-21/ForgeMCU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hackathon-dark.svg"><img alt="First prize, HCLTech Embedded Systems Hackathon (February 2026): ForgeMCU Studio, a multi-agent pipeline from one JSON spec to firmware, tests and builds." src="assets/hackathon-light.svg" width="100%"></picture></a>
 
-### A small operating principle
+<br><br>
 
-```text
-┌──────────────────────┐
-│ understand the gap   │
-│ model the domain     │
-│ ship the core        │
-│ measure the outcome  │
-│ improve in public    │
-└──────────────────────┘
-```
+<p>
+<a href="https://github.com/jeeva-m-21/shopfront"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-shopfront-dark.svg"><img alt="Shopfront: PostGIS + MCP local-business directory" src="assets/proj-shopfront-light.svg" width="49%"></picture></a>&nbsp;
+<a href="https://github.com/jeeva-m-21/samsung-track3-pathfinder"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-eskf-dark.svg"><img alt="Path Finder ESKF: C++17 inertial navigation" src="assets/proj-eskf-light.svg" width="49%"></picture></a>
+</p>
+<p>
+<a href="https://github.com/jeeva-m-21/HeatScape-GCC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-heatscape-dark.svg"><img alt="HeatScape GCC: geospatial ML heat-risk planner" src="assets/proj-heatscape-light.svg" width="49%"></picture></a>&nbsp;
+<a href="https://github.com/jeeva-m-21/ResearchOS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-researchos-dark.svg"><img alt="ResearchOS: DDD backend platform for ML engineering" src="assets/proj-researchos-light.svg" width="49%"></picture></a>
+</p>
 
-**Current mode:** curious, building, looking for hard problems with real users.
+<sub>&nbsp;More in <a href="https://github.com/jeeva-m-21?tab=repositories">all repositories</a>, including the <a href="https://github.com/jeeva-m-21/traffic-violation-detector">YOLO11 traffic-violation detector</a>.</sub>
 
-</td>
-</tr>
-</table>
+<br><br>
 
-## Selected work
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-02-dark.svg"><img alt="02 Open source: Merged upstream" src="assets/section-02-light.svg" width="100%"></picture>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### ResearchOS
-
-**Research infrastructure with a memory.**
-
-Experiments, notebooks, papers, artifacts, provenance, hybrid search, and AI assistance in one connected system.
-
-`DDD` `FastAPI` `PostgreSQL` `pgvector` `Redis Streams` `Next.js`
-
-<a href="https://github.com/jeeva-m-21/ResearchOS">↳ inspect the architecture</a>
-
-</td>
-<td width="50%" valign="top">
-
-### ProblemAtlas
-
-**Problem discovery before solution theatre.**
-
-A platform for finding real-world gaps, collecting evidence, and creating collaborative spaces around meaningful problems.
-
-`Next.js` `React` `TypeScript` `Tailwind` `Framer Motion`
-
-<a href="https://github.com/jeeva-m-21/ProblemAtlas">↳ explore the prototype</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ForgeMCU
-
-**AI-assisted embedded development.**
-
-Exploring agentic workflows for firmware generation, MCU projects, and hardware-aware tooling.
-
-`Embedded` `MCU` `Firmware` `AI workflows`
-
-<a href="https://github.com/jeeva-m-21/ForgeMCU">↳ enter the workbench</a>
-
-</td>
-<td width="50%" valign="top">
-
-### Edge intelligence
-
-**Computer vision where it matters.**
-
-Crop-density estimation, leaf segmentation, and water monitoring for practical field-facing intelligence.
-
-`Python` `PyTorch` `YOLOv8` `OpenCV`
-
-<a href="https://github.com/jeeva-m-21?tab=repositories">↳ browse the experiments</a>
-
-</td>
-</tr>
-</table>
-
-## Systems I like to make legible
-
-<div align="center">
-
-<img src="https://quickchart.io/chart?c=%7Btype%3A%27doughnut%27%2Cdata%3A%7Blabels%3A%5B%27Domain%27%2C%27Core%27%2C%27Intelligence%27%2C%27Evidence%27%5D%2Cdatasets%3A%5B%7Bdata%3A%5B25%2C25%2C25%2C25%5D%2CbackgroundColor%3A%5B%27%23C96442%27%2C%27%23D97757%27%2C%27%23B8B7A8%27%2C%27%2330302E%27%5D%7D%5D%7D%2Coptions%3A%7Bplugins%3A%7Blegend%3A%7Bposition%3A%27bottom%27%7D%7D%7D%7D&backgroundColor=F5F4ED&width=620&height=250" alt="A system is domain, core, intelligence, and evidence" />
-
-</div>
-
-<table>
-<tr>
-<td width="25%" align="center"><b>01</b><br /><sub>Domain<br />boundaries</sub></td>
-<td width="25%" align="center"><b>02</b><br /><sub>Reliable<br />core</sub></td>
-<td width="25%" align="center"><b>03</b><br /><sub>Search +<br />intelligence</sub></td>
-<td width="25%" align="center"><b>04</b><br /><sub>Evidence +<br />feedback</sub></td>
-</tr>
-</table>
-
-> Good architecture is not decoration. It is the map that lets a team move quickly without getting lost.
-
-## Current technical orbit
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,ts,react,nextjs,fastapi,postgres,redis,docker,kubernetes,pytorch,opencv,git,github,linux&perline=7" alt="Technology icons" />
-
-</div>
+<a href="https://github.com/search?q=author%3Ajeeva-m-21+is%3Apr+is%3Amerged&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="9 merged pull requests across 6 upstream projects: Apache Polaris, ClickHouse Loom, neo.mjs, git-cola, Paca and Optiland." src="assets/oss-light.svg" width="100%"></picture></a>
 
 <details>
-<summary><b>Open the full loadout</b></summary>
-<br />
+<summary><b>All merged pull requests</b></summary>
+<br>
 
-| Area | Tools |
-|---|---|
-| Application systems | Python, FastAPI, TypeScript, React, Next.js |
-| Data and retrieval | PostgreSQL, pgvector, Redis, hybrid search |
-| AI and vision | PyTorch, YOLOv8, OpenCV, embeddings, tool-using agents |
-| Delivery | Docker, Kubernetes, GitHub Actions, Linux |
-| Design habits | DDD, hexagonal architecture, event-driven systems, testable boundaries |
+| Project | Pull request | Diff |
+|---|---|---|
+| [apache/polaris](https://github.com/apache/polaris) | [#6309 docs: troubleshooting page for credential vending and authorization](https://github.com/apache/polaris/pull/6309) | `+92 −6` |
+| [ClickHouse/loom](https://github.com/ClickHouse/loom) | [#2121 ingest-transcript imports Claude and ChatGPT data exports](https://github.com/ClickHouse/loom/pull/2121) | `+4,100 −202` |
+| | [#2049 CLI import commands print help text for --org and --namespace](https://github.com/ClickHouse/loom/pull/2049) | `+28 −11` |
+| | [#2050 CLI tracker, decisions and knowledge commands print help for --org](https://github.com/ClickHouse/loom/pull/2050) | `+20 −12` |
+| [neomjs/neo](https://github.com/neomjs/neo) | [#23519 refactor(css): modernize legacy Apps and Examples CSS](https://github.com/neomjs/neo/pull/23519) | `+107 −135` |
+| | [#23532 fix(covid): map N. Korea flag alias to the right asset](https://github.com/neomjs/neo/pull/23532) | `+81 −29` |
+| [git-cola/git-cola](https://github.com/git-cola/git-cola) | [#1664 Clamp saved dialog geometry within desktop bounds](https://github.com/git-cola/git-cola/pull/1664) | `+116 −11` |
+| [Paca-AI/paca](https://github.com/Paca-AI/paca) | [#864 feat(plugins): allow CGNAT addresses for listed private hosts](https://github.com/Paca-AI/paca/pull/864) | `+150 −17` |
+| [optiland/optiland](https://github.com/optiland/optiland) | [#1269 feat(analysis): add ThermalFocusShift analysis](https://github.com/optiland/optiland/pull/1269) | `+515 −0` |
 
 </details>
 
-## Save point
+<br>
 
-I am open to **internships, research collaborations, and difficult engineering problems** involving AI systems, backend architecture, developer experience, or edge intelligence.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-03-dark.svg"><img alt="03 Experience: Where I’ve worked" src="assets/section-03-light.svg" width="100%"></picture>
 
-<div align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg"><img alt="SDE Intern at Zevaras (May–Jul 2026): production RAG platform. AI/ML Engineering Intern at IISc Bangalore (May–Jun 2025): 78 ms on-device segmentation. Integrated M.Tech, VIT Chennai, 9.07 CGPA." src="assets/experience-light.svg" width="100%"></picture>
 
-<a href="https://github.com/jeeva-m-21?tab=repositories"><img src="https://img.shields.io/badge/VIEW%20ALL%20PROJECTS-C96442?style=for-the-badge&logo=github&logoColor=FAF9F5" alt="View all projects" /></a>
-<a href="https://jeeva-m.vercel.app"><img src="https://img.shields.io/badge/READ%20THE%20PORTFOLIO-30302E?style=for-the-badge&logo=vercel&logoColor=FAF9F5" alt="Read the portfolio" /></a>
+<br>
 
-<br /><br />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-04-dark.svg"><img alt="04 Toolkit: What I reach for" src="assets/section-04-light.svg" width="100%"></picture>
 
-<sub><font color="#87867f">v4.0 · warm systems edition · improved in public</font></sub>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg"><img alt="Languages: Python, TypeScript, C++17, Java, SQL. Backend and AI: FastAPI, Next.js, PyTorch, MCP, RAG. Data and infra: PostgreSQL, pgvector, PostGIS, Redis, Docker, Kubernetes. Quality: Vitest, Playwright, pytest, GitHub Actions, CodeQL." src="assets/toolkit-light.svg" width="100%"></picture>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=80&section=footer&text=build%20with%20care%20%2F%2F%20leave%20a%20map&fontSize=18&fontColor=F5F4ED&color=141413" width="100%" alt="Footer" />
+<br>
 
-</div>
+<a href="mailto:jeeva4772@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.svg"><img alt="Say hello. I’m always happy to talk about backend, AI infrastructure and developer tools. Email: jeeva4772@gmail.com" src="assets/contact-light.svg" width="100%"></picture></a>
+
+<p><a href="https://www.jeeva.website"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-site-dark.svg"><img alt="jeeva.website" src="assets/btn-site-light.svg"></picture></a> <a href="https://www.jeeva.website/resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-resume-dark.svg"><img alt="Résumé" src="assets/btn-resume-light.svg"></picture></a> <a href="https://www.linkedin.com/in/jeeva4772/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img alt="LinkedIn" src="assets/btn-linkedin-light.svg"></picture></a> <a href="mailto:jeeva4772@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img alt="Email" src="assets/btn-email-light.svg"></picture></a></p>
+
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jeeva-m-21/jeeva-m-21/output/snake-dark.svg"><img alt="Contribution graph, eaten by a snake" src="https://raw.githubusercontent.com/jeeva-m-21/jeeva-m-21/output/snake-light.svg" width="100%"></picture>
+
+<a href="https://www.jeeva.website"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img alt="Jeeva M · jeeva.website" src="assets/footer-light.svg" width="100%"></picture></a>
