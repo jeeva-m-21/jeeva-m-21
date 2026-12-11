@@ -38,13 +38,12 @@ RECENT = [
     ("Dec 2026", "Transcript import merged into ClickHouse Loom (+4,100 lines)"),
     ("Dec 2026", "Lekt grounding gate: 58% → 95% fully grounded cards"),
     ("Jul 2026", "Finished SDE internship at Zevaras (production RAG)"),
-    ("Feb 2026", "First prize, HCLTech Embedded Systems Hackathon"),
 ]
 HERO_STATS = [
     ("−43%", "agent cost with Kenwise"),
     ("95%", "grounded cards in Lekt"),
     ("9", "merged PRs upstream (Apache, ClickHouse…)"),
-    ("1st", "prize · HCLTech hackathon"),
+    ("2,000+", "codemod downloads in its first week"),
 ]
 LEKT = dict(
     num="01", kind="Full-stack · Web + Android · LLM pipeline", name="Lekt", icon="lekt-icon.svg",
@@ -81,12 +80,6 @@ CODEMOD = dict(
     after=["const users = await db.orm.public.User", "  .where({ active: true })",
            "  .where((u) => u.age.gt(18))", "  .select('id', 'email')",
            "  .orderBy((u) => u.createdAt.desc())", "  .limit(10)", "  .all();"],
-)
-HACKATHON = dict(
-    pitch="A governed multi-agent pipeline that turns one JSON spec into production-style embedded C/C++ "
-          "firmware, unit tests, quality reports and build artifacts.",
-    stats=[("5", "specialised agents"), ("6", "MCU families, STM32 to TI"),
-           ("12", "embedded docs grounding every generation"), ("1", "JSON spec in, firmware out")],
 )
 PROJECTS = [
     dict(slug="shopfront", title="Shopfront", kind="PostGIS + MCP directory",
@@ -127,31 +120,6 @@ OSS = [
     ("optiland/optiland", "Optiland", "optiland", 1118,
      [(1269, "feat(analysis): add ThermalFocusShift analysis", 515, 0)]),
 ]
-EXPERIENCE = [
-    dict(period="May 2026 – Jul 2026", org="Zevaras", role="Software Development Engineer Intern",
-         where="Chennai", stat=("4", "retrieval stages in production"),
-         points=["Built and deployed a FastAPI RAG platform over an internal legal knowledge base.",
-                 "Combined dense vectors, BM25, Reciprocal Rank Fusion and a BGE cross-encoder reranker.",
-                 "Provider interface swaps Amazon Nova, Claude and DeepSeek without touching app logic."],
-         stack=["FastAPI", "PostgreSQL", "pgvector", "AWS Bedrock"]),
-    dict(period="May 2025 – Jun 2025", org="IISc Bangalore", role="AI/ML Engineering Intern · M.S. Bobji Lab",
-         where="Bangalore", stat=("78 ms", "on-device inference"),
-         points=["Trained a 3.1M-parameter YOLOv8 Nano segmentation model on 4,812 annotated leaf polygons.",
-                 "Reached 0.674 mAP@0.5 and cut inference to 78 ms on a Snapdragon 855 for drone crop monitoring."],
-         stack=["PyTorch", "YOLOv8", "OpenCV", "Edge AI"]),
-    dict(period="Expected Jun 2028", org="VIT Chennai", role="Integrated M.Tech in Software Engineering",
-         where="Chennai", stat=("9.07", "CGPA out of 10"),
-         points=["Merit Student Award, twice (2024–25).",
-                 "Coordinator, Frontend Kickstart · ACM VIT Chapter, mentored undergraduates (2024)."],
-         stack=[]),
-]
-SKILLS = [
-    ("Languages", ["Python", "TypeScript", "C++17", "Java", "SQL"]),
-    ("Backend & AI", ["FastAPI", "Next.js", "PyTorch", "MCP", "RAG & reranking"]),
-    ("Data & Infra", ["PostgreSQL", "pgvector", "PostGIS", "Redis", "Docker", "Kubernetes"]),
-    ("Quality", ["Vitest", "Playwright", "pytest", "GitHub Actions", "CodeQL"]),
-]
-
 # ── design tokens (jeeva.website globals.css, plus a GitHub-dark counterpart) ──────────────
 
 THEMES = {
@@ -469,7 +437,7 @@ def hero():
 def stats():
     global DOC
     DOC = d = Doc("stats", "−43% agent cost with Kenwise · 95% grounded cards in Lekt · 9 merged PRs upstream · "
-                           "1st prize, HCLTech hackathon")
+                           "2,000+ codemod downloads in its first week")
     svg, h = metrics(0, 0, W, HERO_STATS, vsize=38, lsize=13.5, pad=24, delay=.1)
     d.add(svg)
     d.write(h)
@@ -658,54 +626,6 @@ def codemod():
     d.write(h)
 
 
-def hackathon():
-    global DOC
-    DOC = d = Doc("hackathon", "First prize, HCLTech Embedded Systems Hackathon: ForgeMCU Studio.")
-    body = []
-    body.append(G(C(48, 51, 16, "amber") + T(48, 56.5, "1", "sans-sb", 15, "bg", "middle")
-                  + eyebrow(76, 56, "First prize · February 2026", c="ink"), 0))
-    body.append(G(T(30, 124, "HCLTech Embedded Systems Hackathon", "serif", 44, "ink", ls=-.4), .08))
-    body.append(G(T(32, 158, "ForgeMCU Studio", "sans-sb", 16, "ink"), .12))
-    svg, n = P(32, 184, HACKATHON["pitch"], "sans", 15, W - 64, 23, "ink2")
-    body.append(G(svg, .16))
-    y = 184 + (n - 1) * 23 + 50
-
-    # pipeline: spec → 5 agents → firmware
-    nodes = ["JSON spec", "architecture", "code", "test", "quality", "build", "firmware + tests"]
-    widths = [width("mono", s, 12) + 28 for s in nodes]
-    gap = (W - 64 - sum(widths)) / (len(nodes) - 1)
-    nh, ny = 38, y + 30
-    xs, cx = [], 32.0
-    for wv in widths:
-        xs.append(cx)
-        cx += wv + gap
-    gx0, gx1 = xs[1] - 12, xs[5] + widths[5] + 12
-    body.append(G(R(gx0, y - 4, gx1 - gx0, nh + 52, 12, "bluesoft", "blue", 1, ' stroke-dasharray="4 4"')
-                  + T(gx0 + 14, y + 15, "5 AGENTS · LANGGRAPH · EVERY I/O VALIDATED OVER MCP", "mono", 10.5,
-                      "blue", ls=.5), .25, "fi"))
-    for i in range(len(nodes) - 1):
-        x1, x2 = xs[i] + widths[i], xs[i + 1]
-        body.append(G(L(x1 + 2, ny + nh / 2, x2 - 2, ny + nh / 2, "faint", 1.4, ' class="dash"'), .4, "fi"))
-    for i, (s, xv, wv) in enumerate(zip(nodes, xs, widths)):
-        end = i in (0, len(nodes) - 1)
-        node = R(xv, ny, wv, nh, 9, "ink" if end else "bg", None if end else "strong")
-        node += T(xv + wv / 2, ny + nh / 2 + 4, s, "mono", 12, "inv" if end else "ink", "middle")
-        body.append(G(node, .3 + i * .07))
-    # a packet travelling down the pipeline
-    path = f"M{xs[0] + widths[0]},{ny + nh / 2} H{xs[-1]}"
-    body.append(f'<circle r="3.5" style="fill:var(--accent)"><animateMotion dur="3.2s" repeatCount="indefinite" '
-                f'path="{path}"/></circle>')
-    y = ny + nh + 48
-    svg, mh = metrics(32, y, W - 64, HACKATHON["stats"], vsize=30, lsize=12.5, delay=.6)
-    body.append(svg)
-    y += mh + 34
-    body.append(G(T(32, y, "↗  github.com/jeeva-m-21/ForgeMCU  ·  Python · FastAPI · React · TypeScript · MCP",
-                    "mono", 12, "muted"), .8))
-    h = y + 30
-    d.add(card_shell(h), *body)
-    d.write(h)
-
-
 def mini_cards():
     global DOC
     cw = 430
@@ -799,88 +719,6 @@ def merge_icon(x, y) -> str:
             f'<path d="M{x + 3} {y + 4}C{x + 3} {y + 7} {x + 6} {y + 7} {x + 9} {y + 7}"/></g>')
 
 
-def experience():
-    global DOC
-    DOC = d = Doc("experience", "Experience: Zevaras, IISc Bangalore; education: VIT Chennai.")
-    body, y = [], 16
-    lx, tx, sx = 14, 48, W - 8
-    first = y
-    for i, e in enumerate(EXPERIENCE):
-        dl = .1 + i * .15
-        blk = C(lx, y + 10, 5, "accent" if i == 0 else "ink")
-        blk += T(tx, y + 15, e["period"], "mono", 12, "muted")
-        blk += T(tx - 1, y + 56, e["org"], "serif", 36, "ink", ls=-.4)
-        blk += T(tx, y + 82, e["role"], "sans-m", 14.5, "ink2")
-        blk += T(tx + width("sans-m", e["role"], 14.5) + 10, y + 82, "· " + e["where"], "sans", 14.5, "faint")
-        blk += T(sx, y + 52, e["stat"][0], "sans-sb", 34, "ink", "end", -.6)
-        blk += T(sx, y + 74, e["stat"][1], "sans", 12.5, "muted", "end")
-        yy = y + 112
-        for pt in e["points"]:
-            lines = wrap(pt, "sans", 14, 640)
-            blk += R(tx, yy - 8, 6, 1.5, 0, "faint")
-            blk += "".join(T(tx + 16, yy + j * 21, ln, "sans", 14, "muted") for j, ln in enumerate(lines))
-            yy += len(lines) * 21 + 6
-        body.append(G(blk, dl))
-        if e["stack"]:
-            svg, ch = chips(tx, yy + 4, 640, e["stack"], delay=dl + .1)
-            body.append(svg)
-            yy += ch + 10
-        last_dot = y + 10
-        y = yy + 34
-        if i < len(EXPERIENCE) - 1:
-            body.append(L(tx, y - 18, W, y - 18, "line"))
-    body.insert(0, L(lx, first + 10, lx, last_dot, "strong", 1.5))
-    d.add(*body)
-    d.write(y - 44)
-
-
-def toolkit():
-    global DOC
-    DOC = d = Doc("toolkit", "Toolkit: " + "; ".join(f"{h}: {', '.join(i)}" for h, i in SKILLS))
-    cw = W / 4
-    body, h = [], 0
-    for c, (head, items) in enumerate(SKILLS):
-        x = c * cw
-        if c:
-            body.append(L(x, 0, x, 62 + 5 * 30 + 6, "line"))
-        px = x + (0 if c == 0 else 24)
-        body.append(G(eyebrow(px, 24, head), c * .08))
-        for i, it in enumerate(items):
-            iy = 62 + i * 30
-            body.append(G(R(px, iy - 8, 6, 6, 1.5, "strong") + T(px + 16, iy, it, "sans", 15, "ink"),
-                          .15 + c * .08 + i * .04))
-            h = max(h, iy)
-    d.add(*body)
-    d.write(h + 16)
-
-
-def contact():
-    global DOC
-    DOC = d = Doc("contact", "Say hello. Email is the best way to reach me: jeeva4772@gmail.com")
-    h = 260
-    d.defs.append('<pattern id="grid2" width="44" height="44" patternUnits="userSpaceOnUse">'
-                  '<path d="M44 0H0V44" fill="none" style="stroke:var(--line)" stroke-width="1"/></pattern>'
-                  '<radialGradient id="gm2" cx=".85" cy=".5" r=".55"><stop offset="0" stop-color="#fff"/>'
-                  f'<stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>'
-                  f'<mask id="mk2"><rect width="{W}" height="{h}" fill="url(#gm2)"/></mask>'
-                  f'<clipPath id="cc"><rect x="1" y="1" width="{W - 2}" height="{h - 2}" rx="16"/></clipPath>')
-    body = [R(.5, .5, W - 1, h - 1, 16, "soft", "line"),
-            f'<g clip-path="url(#cc)"><rect width="{W}" height="{h}" fill="url(#grid2)" mask="url(#mk2)"/></g>',
-            G(eyebrow(36, 52, "Contact", "05"), 0),
-            G(T(34, 128, "Say hello.", "serif", 72, "ink", ls=-1), .08)]
-    svg, n = P(36, 170, "I’m always happy to talk about backend, AI infrastructure and developer tools. "
-                        "Email is the best way to reach me.", "sans", 16, 470, 25, "ink2")
-    body.append(G(svg, .16))
-    mail = "jeeva4772@gmail.com"
-    body.append(G(T(36, 170 + n * 25 + 18, mail, "mono-m", 15, "ink")
-                  + L(36, 170 + n * 25 + 24, 36 + width("mono-m", mail, 15), 170 + n * 25 + 24, "ink", 1.2), .24))
-    # signature mark on the right: the "J." monogram, set in the display serif
-    body.append(G(T(W - 70, 200, "J", "serif-i", 190, "ink", "end", op=.9)
-                  + C(W - 58, 190, 9, "accent", ' class="pulse"'), .2, "fi"))
-    d.add(*body)
-    d.write(h)
-
-
 def button(name, label, primary=False):
     global DOC
     w = math.ceil(width("sans-m", label, 14) + 36)
@@ -912,16 +750,10 @@ def main():
     lekt()
     kenwise()
     codemod()
-    hackathon()
     mini_cards()
     section("02", "Open source", "Merged upstream", "Fixes and features accepted by maintainers at Apache, "
                                                     "ClickHouse and others.")
     oss()
-    section("03", "Experience", "Where I’ve worked", "Internships in production RAG and edge computer vision.")
-    experience()
-    section("04", "Toolkit", "What I reach for", "Chosen per problem; these are the defaults.")
-    toolkit()
-    contact()
     button("site", "jeeva.website ↗", primary=True)
     button("resume", "Résumé ↗")
     button("linkedin", "LinkedIn ↗")

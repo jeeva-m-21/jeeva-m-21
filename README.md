@@ -4,7 +4,7 @@
 
 <p><a href="https://www.jeeva.website"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-site-dark.svg"><img alt="jeeva.website" src="assets/btn-site-light.svg"></picture></a> <a href="https://www.jeeva.website/resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-resume-dark.svg"><img alt="Résumé" src="assets/btn-resume-light.svg"></picture></a> <a href="https://www.linkedin.com/in/jeeva4772/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img alt="LinkedIn" src="assets/btn-linkedin-light.svg"></picture></a> <a href="mailto:jeeva4772@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img alt="Email" src="assets/btn-email-light.svg"></picture></a></p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img alt="−43% agent cost with Kenwise · 95% grounded cards in Lekt · 9 merged PRs upstream · 1st prize, HCLTech hackathon" src="assets/stats-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img alt="−43% agent cost with Kenwise · 95% grounded cards in Lekt · 9 merged PRs upstream · 2,000+ codemod downloads in its first week" src="assets/stats-light.svg" width="100%"></picture>
 
 <br>
 
@@ -25,10 +25,6 @@
 <a href="https://github.com/jeeva-m-21/prisma-v8-codemod"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codemod-dark.svg"><img alt="prisma-v8-codemod: migrates Prisma 7 queries to Prisma 8’s fluent ORM API. 80% of real queries auto-rewritten." src="assets/codemod-light.svg" width="100%"></picture></a>
 
 <sub>&nbsp;<a href="https://github.com/jeeva-m-21/prisma-v8-codemod">Source</a> · <a href="https://www.npmjs.com/package/prisma-v8-codemod">npm</a> · <a href="https://github.com/prisma/orm/issues/31381">Reported a Prisma 8 behaviour change upstream</a> &nbsp; <a href="https://www.npmjs.com/package/prisma-v8-codemod"><img alt="prisma-v8-codemod npm downloads" src="https://img.shields.io/npm/dm/prisma-v8-codemod?style=flat-square&label=downloads&color=0c0c0e&labelColor=5f6368"></a></sub>
-
-<br><br>
-
-<a href="https://github.com/jeeva-m-21/ForgeMCU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hackathon-dark.svg"><img alt="First prize, HCLTech Embedded Systems Hackathon (February 2026): ForgeMCU Studio, a multi-agent pipeline from one JSON spec to firmware, tests and builds." src="assets/hackathon-light.svg" width="100%"></picture></a>
 
 <br><br>
 
@@ -66,24 +62,6 @@
 | [optiland/optiland](https://github.com/optiland/optiland) | [#1269 feat(analysis): add ThermalFocusShift analysis](https://github.com/optiland/optiland/pull/1269) | `+515 −0` |
 
 </details>
-
-<br>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-03-dark.svg"><img alt="03 Experience: Where I’ve worked" src="assets/section-03-light.svg" width="100%"></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg"><img alt="SDE Intern at Zevaras (May–Jul 2026): production RAG platform. AI/ML Engineering Intern at IISc Bangalore (May–Jun 2025): 78 ms on-device segmentation. Integrated M.Tech, VIT Chennai, 9.07 CGPA." src="assets/experience-light.svg" width="100%"></picture>
-
-<br>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-04-dark.svg"><img alt="04 Toolkit: What I reach for" src="assets/section-04-light.svg" width="100%"></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg"><img alt="Languages: Python, TypeScript, C++17, Java, SQL. Backend and AI: FastAPI, Next.js, PyTorch, MCP, RAG. Data and infra: PostgreSQL, pgvector, PostGIS, Redis, Docker, Kubernetes. Quality: Vitest, Playwright, pytest, GitHub Actions, CodeQL." src="assets/toolkit-light.svg" width="100%"></picture>
-
-<br>
-
-<a href="mailto:jeeva4772@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.svg"><img alt="Say hello. I’m always happy to talk about backend, AI infrastructure and developer tools. Email: jeeva4772@gmail.com" src="assets/contact-light.svg" width="100%"></picture></a>
-
-<p><a href="https://www.jeeva.website"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-site-dark.svg"><img alt="jeeva.website" src="assets/btn-site-light.svg"></picture></a> <a href="https://www.jeeva.website/resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-resume-dark.svg"><img alt="Résumé" src="assets/btn-resume-light.svg"></picture></a> <a href="https://www.linkedin.com/in/jeeva4772/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img alt="LinkedIn" src="assets/btn-linkedin-light.svg"></picture></a> <a href="mailto:jeeva4772@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img alt="Email" src="assets/btn-email-light.svg"></picture></a></p>
 
 <br>
 
